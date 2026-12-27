@@ -53,7 +53,7 @@ Want to learn something new while you're here?
 
 ### `github_stats`
 
-<div align="center">
+<!-- <div align="center">
   <table>
     <tr>
       <td width="50%">
@@ -64,7 +64,7 @@ Want to learn something new while you're here?
       </td>
     </tr>
   </table>
-</div>
+</div> -->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=MohammadAdnanKhan&theme=transparent&hide_border=true&title_color=0e75b6&text_color=888888&ring=0e75b6&fire=0e75b6&currStreakLabel=0e75b6" alt="GitHub Streak" />
